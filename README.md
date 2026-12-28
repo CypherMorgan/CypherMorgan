@@ -28,11 +28,27 @@ No fixed lane. Just curiosity and a terminal.
 
 `EXPERIMENTAL PROJECTS` &nbsp; `TECHNOLOGY`
 
-### `03 / TECH & TOOLS`
+### `03 / NOW PLAYING`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,git,github,vscode,linux,docker&theme=dark" />
+<a href="https://open.spotify.com/track/7J9kVoC5PUiY5spFFOsH1F">
+
+<img src="https://img.shields.io/badge/♫%20NOW%20PLAYING-RESURRECT%20%E2%80%94%20LIL%20REVIVE-080c10?style=for-the-badge&labelColor=080c10&color=00e5ff" />
+
+</a>
+
+<br/><br/>
+
+<a href="https://open.spotify.com/track/7J9kVoC5PUiY5spFFOsH1F">
+  <img src="https://img.shields.io/badge/OPEN%20IN-SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" />
+</a>
+
+</div>
+
+<div align="center">
+
+<sub>ON REPEAT. NO SKIPS.</sub>
 
 </div>
 
